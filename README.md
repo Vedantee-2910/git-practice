@@ -1,1 +1,1 @@
-# git-practice
+Learning Git with Codespaces
